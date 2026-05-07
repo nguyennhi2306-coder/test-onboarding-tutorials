@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Onboarding Tutorials</title>
+
+<style>
+:root {
+  --uds-blue: #000064;
+  --uds-orange: #ff8b00;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f5f5f5;
+  color: #333;
+}
+
+/* HEADER */
+header {
+  background: var(--uds-blue);
+  color: white;
+  text-align: center;
+  padding: 48px 20px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.4rem;
+}
+
+.header-subtitle {
+  margin-top: 16px;
+  font-size: 1.2rem;
+}
+
+/* PROGRESS BAR */
+#progressWrapper {
+  max-width: 900px;
+  height: 12px;
+  background: #e0e0e0;
+  border-radius: 6px;
+  margin: 30px auto;
+  overflow: hidden;
+}
+
+#progressBar {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, var(--uds-blue), var(--uds-orange));
+}
+
+/* PAGES */
+.page {
+  display: none;
+  max-width: 900px;
+  margin: 0 auto 60px;
+  padding: 0 20px;
+}
+
+.page.active {
+  display: block;
+}
+
+.card {
+  background: white;
+  padding: 28px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+h2, h3 {
+  color: var(--uds-blue);
+}
+
+/* VIDEO EMBED */
+iframe.video {
+  width: 100%;
+  height: 480px;
+  border: none;
+  margin-top: 16px;
+}
+
+/* NAV */
+.nav {
+  margin-top: 24px;
+  display: flex;
+  justify-content: space-between;
+}
+
+button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 20px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.back-btn { background: #e0e0e0; }
+.next-btn { background: var(--uds-blue); color: white; }
+.done-btn { background: var(--uds-orange); color: white; }
+
+/* THANK YOU */
+.thank-you { text-align: center; }
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Onboarding Tutorials</h1>
+  <p class="header-subtitle">Welcome to German UDS! We are very glad to have you on board.</p>
+</header>
+
+<div id="progressWrapper"><div id="progressBar"></div></div>
+
+<!-- PAGE 1 -->
+<div class="page active" id="page1">
+  <div class="card">
+    <p>Please find our onboarding tutorials, where you can learn more about the software, tools, and applications we use.</p>
+    <p>These resources are designed to help you become familiar with our systems and get started smoothly.</p>
+    <p>Once again, welcome to the team! 😊</p>
+    <div class="nav">
+      <span></span>
+      <button class="next-btn" onclick="nextPage()">Start</button>
+    </div>
+  </div>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page" id="page2">
+  <div class="card">
+    <h2>1. Overview & Personio</h2>
+    <iframe class="video"
+      src="https://buds365.sharepoint.com/sites/1000GermanUDS-WorkingMelanie/_layouts/15/embed.aspx?UniqueId=481b805e-2ef1-479a-a93a-dcd8b677c604&embed=%7B%22ust%22%3Atrue%7D"
+      allowfullscreen
+      scrolling="no">
+    </iframe>
+    <div class="nav">
+      <button class="back-btn" onclick="prevPage()">Back</button>
+      <button class="next-btn" onclick="nextPage()">Next</button>
+    </div>
+  </div>
+</div>
+
+<!-- PAGE 3 -->
+<div class="page" id="page3">
+  <div class="card">
+    <h2>2. Loop</h2>
+    <iframe class="video"
+      src="https://buds365.sharepoint.com/sites/1000GermanUDS-WorkingMelanie/_layouts/15/embed.aspx?UniqueId=1a5709b1-d00d-4248-8b87-b840fc5802f8&embed=%7B%22ust%22%3Atrue%7D"
+      allowfullscreen
+      scrolling="no">
+    </iframe>
+    <div class="nav">
+      <button class="back-btn" onclick="prevPage()">Back</button>
+      <button class="next-btn" onclick="nextPage()">Next</button>
+    </div>
+  </div>
+</div>
+
+<!-- PAGE 4 -->
+<div class="page" id="page4">
+  <div class="card">
+    <h2>3. Planner</h2>
+    <iframe class="video"
+      src="https://buds365.sharepoint.com/sites/1000GermanUDS-WorkingMelanie/_layouts/15/embed.aspx?UniqueId=b4b9eac6-fb38-4a30-a8dc-1c9f7ff0c61e&embed=%7B%22ust%22%3Atrue%7D"
+      allowfullscreen
+      scrolling="no">
+    </iframe>
+    <div class="nav">
+      <button class="back-btn" onclick="prevPage()">Back</button>
+      <button class="next-btn" onclick="nextPage()">Next</button>
+    </div>
+  </div>
+</div>
+
+<!-- PAGE 5 -->
+<div class="page" id="page5">
+  <div class="card">
+    <h2>4. Internal Communication</h2>
+    <iframe class="video"
+      src="https://buds365.sharepoint.com/sites/1000GermanUDS-WorkingMelanie/_layouts/15/embed.aspx?UniqueId=5d8fc2f7-8d03-41bc-82e8-99a72ddb9a36&embed=%7B%22ust%22%3Atrue%7D"
+      allowfullscreen
+      scrolling="no">
+    </iframe>
+    <div class="nav">
+      <button class="back-btn" onclick="prevPage()">Back</button>
+      <button class="next-btn" onclick="nextPage()">Next</button>
+    </div>
+  </div>
+</div>
+
+<!-- PAGE 6 -->
+<div class="page" id="page6">
+  <div class="card">
+    <h2>5. Outlook</h2>
+    <h3>5.1 Outlook</h3>
+    <iframe class="video"
+      src="https://buds365.sharepoint.com/sites/1000GermanUDS-WorkingMelanie/_layouts/15/embed.aspx?UniqueId=fbed3bc4-a36d-4be7-bfec-b0b6dd4dc93a&embed=%7B%22ust%22%3Atrue%7D"
+      allowfullscreen
+      scrolling="no">
+    </iframe>
+
+    <h3>5.2 Outlook Calendar</h3>
+    <iframe class="video"
+      src="https://buds365.sharepoint.com/sites/1000GermanUDS-WorkingMelanie/_layouts/15/embed.aspx?UniqueId=f16fafe4-5ec7-4a67-aeea-398d90597b80&embed=%7B%22ust%22%3Atrue%7D"
+      allowfullscreen
+      scrolling="no">
+    </iframe>
+
+    <div class="nav">
+      <button class="back-btn" onclick="prevPage()">Back</button>
+      <button class="next-btn" onclick="nextPage()">Next</button>
+    </div>
+  </div>
+</div>
+
+<!-- PAGE 7 -->
+<div class="page" id="page7">
+  <div class="card thank-you">
+    <h2>Thank you for watching our onboarding videos! 🎉</h2>
+    <p>We hope these sessions helped you gain a better overview of our tools and processes.</p>
+    <p>Please take a moment to share your feedback.</p>
+    <iframe
+      src="https://forms.office.com/Pages/ResponsePage.aspx?id=5-7KcjaquE2jdutla7CSwr5RcK9tpHpCv110xfKXAbhUNVlYN0tVUTIwT1M3MzhaWlkzQU5MSk9EQi4u"
+      width="100%"
+      height="600"
+      frameborder="0">
+    </iframe>
+    <div style="margin-top:30px;">
+      <button class="done-btn">Completed</button>
+    </div>
+  </div>
+</div>
+
+<script>
+let currentPage = 1;
+const totalPages = 7;
+
+function showPage(page) {
+  document.querySelectorAll(".page").forEach(p => p.classList.remove("active"));
+  document.getElementById("page" + page).classList.add("active");
+  document.getElementById("progressBar").style.width =
+    Math.round((page - 1) / (totalPages - 1) * 100) + "%";
+}
+
+function nextPage() {
+  if (currentPage < totalPages) { currentPage++; showPage(currentPage); }
+}
+
+function prevPage() {
+  if (currentPage > 1) { currentPage--; showPage(currentPage); }
+}
+
+window.onload = () => showPage(currentPage);
+</script>
+
+</body>
+</html>
